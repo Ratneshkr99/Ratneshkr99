@@ -6,6 +6,10 @@ QA and security testing professional building AI-assisted test automation.
 
 **Impact:** 1,100+ bugs logged in 12 months · 4+ years in QA
 
+## Demo code
+
+**[playwright-qa-demo](https://github.com/Ratneshkr99/playwright-qa-demo):** data-driven Playwright + TypeScript tests with API access-control checks, running in GitHub Actions. Uses dummy data only.
+
 ## Projects (last 12 months)
 
 | Project | What I did |
